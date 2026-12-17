@@ -278,6 +278,7 @@
 - Freerouting 官方网站：https://freerouting.org/
 - Flux（AI 赋能的云端协作式 PCB 平台）：https://www.flux.ai/
 - Quilter（物理驱动 AI 的 PCB 自动布局产品）：https://www.quilter.ai/
+- Knit（在 Altium Designer 与 Cadence Allegro 中布局布线的 PCB 设计智能体）：https://knitpcb.com/
 
 ---
 
