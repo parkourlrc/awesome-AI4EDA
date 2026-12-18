@@ -220,6 +220,11 @@
   - 链接：https://github.com/AiEDA/iDATA
   - 说明：包含多个芯片设计任务的数据集，适用于物理设计与布局优化。
 
+- **SILICONPILOT**
+  - 链接：https://github.com/nazeeh111/SILICONPILOT
+  - 说明：Open-source compiler and routed design-space explorer turning small neural classifiers into verified fixed-point Verilog with recorded Lattice ECP5 synthesis metrics.
+  - 许可证：Apache-2.0
+
 ---
 
 ## 相关综述/论文（含引用）
